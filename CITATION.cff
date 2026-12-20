@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and cite Araujo-Pardo, Cordero-Michel, González-Moreno and Hernando for the problem, equivalence, bounds and seven-colouring."
+title: "The locating chromatic numbers of the Hoffman–Singleton graph"
+type: software
+authors:
+  - family-names: Norris
+    given-names: Finnegan
+    affiliation: Independent researcher
+date-released: 2026-12-19
+year: 2026
+url: "https://github.com/12fn/hoffman-singleton-locating"
+repository-code: "https://github.com/12fn/hoffman-singleton-locating"
+license: Apache-2.0
+keywords:
+  - Hoffman–Singleton graph
+  - locating chromatic number
+  - neighbour-locating chromatic number
+  - formal verification
+  - Lean 4
+references:
+  - type: article
+    authors:
+      - family-names: Araujo-Pardo
+        given-names: G.
+      - family-names: Cordero-Michel
+        given-names: N.
+      - family-names: González-Moreno
+        given-names: D.
+      - family-names: Hernando
+        given-names: C.
+    title: "Locating and neighbor-locating chromatic numbers of Moore cages of girth 5 and 6"
+    year: 2026
+    url: "https://arxiv.org/abs/2612.25442v1"
+    identifiers:
+      - type: other
+        value: "arXiv:2612.25442v1"
